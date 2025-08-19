@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About nshuti designer - Our story, mission, and commitment to timeless fashion design.">
+    <title>About - nshuti designer</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts - Playfair Display italic -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+    <!-- Algerian Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Algerian&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+            <div class="container">
+                <a class="navbar-brand brand-name" href="index.html">nshuti designer</a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Shop
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="shop.html">All Products</a></li>
+                                <li><a class="dropdown-item" href="shop.html?category=dresses">Dresses</a></li>
+                                <li><a class="dropdown-item" href="shop.html?category=tops">Tops</a></li>
+                                <li><a class="dropdown-item" href="shop.html?category=bottoms">Bottoms</a></li>
+                                <li><a class="dropdown-item" href="shop.html?category=accessories">Accessories</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    
+                    <!-- Search and Cart -->
+                    <div class="navbar-nav ms-auto">
+                        <div class="nav-item me-3">
+                            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#searchModal">
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.098zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="nav-item me-3">
+                            <a href="cart.html" class="btn btn-outline-primary btn-sm position-relative">
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                                </svg>
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count">
+                                    0
+                                </span>
+                            </a>
+                        </div>
+                        <div class="nav-item">
+                            <a href="account.html" class="btn btn-outline-primary btn-sm">
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-normal mb-3">About <span class="brand-name">nshuti designer</span></h1>
+                    <p class="lead text-muted">Discover our journey, mission, and commitment to timeless fashion</p>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">About</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="our-story py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="story-content">
+                        <h2 class="display-5 fw-normal mb-4">Our Story</h2>
+                        <p class="lead mb-4">Founded with a passion for timeless elegance, <span class="brand-name">nshuti designer</span> emerged from a simple yet profound belief: that true style transcends trends and celebrates individual expression.</p>
+                        <p class="mb-4">What began as a small atelier in the heart of the city has grown into a beloved fashion house, known for its commitment to quality craftsmanship and sophisticated design. Every piece we create tells a story of dedication, creativity, and the pursuit of perfection.</p>
+                        <p class="mb-4">Our journey is marked by countless hours of meticulous attention to detail, from the initial sketch to the final stitch. We believe that fashion should not only look beautiful but feel extraordinary, empowering the wearer to express their unique personality with confidence and grace.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/2C60DF0D-20AB-4C8C-A99E-107BDF82DE79.webp" class="img-fluid rounded" alt="Our Story" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="mission-values py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="value-card text-center p-4">
+                        <div class="value-icon mb-3">
+                            <svg width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M8 0C3.582 0 0 3.582 0 8s3.582 8 8 8 8-3.582 8-8-3.582-8-8-8zM4.5 7.5a.5.5 0 0 1 0 1H2.5a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v1zm5 0a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h2z"/>
+                            </svg>
+                        </div>
+                        <h4 class="fw-normal mb-3">Quality Craftsmanship</h4>
+                        <p class="text-muted">We believe in creating pieces that stand the test of time, using only the finest materials and traditional techniques passed down through generations.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="value-card text-center p-4">
+                        <div class="value-icon mb-3">
+                            <svg width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M8 0C3.582 0 0 3.582 0 8s3.582 8 8 8 8-3.582 8-8-3.582-8-8-8zM4.5 7.5a.5.5 0 0 1 0 1H2.5a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v1zm5 0a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h2z"/>
+                            </svg>
+                        </div>
+                        <h4 class="fw-normal mb-3">Timeless Design</h4>
+                        <p class="text-muted">Our designs focus on classic silhouettes and sophisticated details that never go out of style, ensuring your investment pieces remain relevant season after season.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="value-card text-center p-4">
+                        <div class="value-icon mb-3">
+                            <svg width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M8 0C3.582 0 0 3.582 0 8s3.582 8 8 8 8-3.582 8-8-3.582-8-8-8zM4.5 7.5a.5.5 0 0 1 0 1H2.5a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v1zm5 0a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h2z"/>
+                            </svg>
+                        </div>
+                        <h4 class="fw-normal mb-3">Individual Expression</h4>
+                        <p class="text-muted">We celebrate the uniqueness of every individual, creating pieces that enhance personal style and allow for authentic self-expression.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-normal mb-3">Meet Our Team</h2>
+                <p class="lead text-muted">The passionate individuals behind every <span class="brand-name">nshuti designer</span> creation</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="team-member text-center">
+                        <img src="images/1CF61397-0917-405D-8836-0A7819E7D60B.webp" class="img-fluid rounded-circle mb-3" alt="Team Member 1" loading="lazy">
+                        <h5 class="fw-normal">Sarah Johnson</h5>
+                        <p class="text-muted">Creative Director</p>
+                        <p class="small">With over 15 years in fashion design, Sarah brings her unique vision and passion for timeless elegance to every collection.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="team-member text-center">
+                        <img src="images/2B1F4C6D-A9D3-4BD4-B944-04D5695D4EB8.webp" class="img-fluid rounded-circle mb-3" alt="Team Member 2" loading="lazy">
+                        <h5 class="fw-normal">Michael Chen</h5>
+                        <p class="text-muted">Head of Production</p>
+                        <p class="small">Michael ensures that every piece meets our exacting standards, overseeing quality control and production processes.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="team-member text-center">
+                        <img src="images/3395ADD5-77F5-41D7-9F97-0E9FCA10D3F1.webp" class="img-fluid rounded-circle mb-3" alt="Team Member 3" loading="lazy">
+                        <h5 class="fw-normal">Emma Rodriguez</h5>
+                        <p class="text-muted">Pattern Maker</p>
+                        <p class="small">Emma's expertise in pattern making brings our designs to life with precision and attention to fit and comfort.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="brand-name mb-3">nshuti designer</h5>
+                    <p class="text-muted">Creating timeless fashion pieces that celebrate individual style and sophistication.</p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
+                        <li><a href="shop.html" class="text-muted text-decoration-none">Shop</a></li>
+                        <li><a href="about.html" class="text-muted text-decoration-none">About</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6>Accepted Payment Methods</h6>
+                    <div class="payment-icons">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visa/visa-original.svg" alt="Visa" title="Visa">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mastercard/mastercard-original.svg" alt="Mastercard" title="Mastercard">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/paypal/paypal-original.svg" alt="PayPal" title="PayPal">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" alt="Apple Pay" title="Apple Pay">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Google Pay" title="Google Pay">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="scripts.js"></script>
+</body>
+</html>
